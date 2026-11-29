@@ -479,7 +479,7 @@ uni-app 和 uni-app x 完整示例项目是2个独立的插件
 ##### 如果你觉得框架对你有用，可以在下方进行评论，也可以进行赞赏。
 ## 2.12.2（2022-11-05）
 * 1、【优化】新增 cancelAddTimeStr 配置，用于单独取消 _add_time_str
-![](https://vkceyugu.cdn.bspapp.com/VKCEYUGU-cf0c5e69-620c-4f3c-84ab-f4619262939f/0092145a-8169-475d-83c5-c873ae8d0c05.png)
+![](https://cdn.fsq.pub/vkdoc/vk-client/0092145a-8169-475d-83c5-c873ae8d0c05.png)
 * 2、【优化】部分API的报错提示
 
 ##### 框架学习Q群：`22466457` 欢迎萌新和大佬来使用和共同改进框架
@@ -632,7 +632,7 @@ exports.main = async (event, context) => {
 * 1、【重要】前端 `微信登录` 、 `微信获取openid` 等接口不再返回 `sessionKey` 取而代之的是返回 `encryptedKey`（加密后的数据，云函数解密后可获得 `sessionKey`）
 * 2、【重要】新增配置 `vk.crypto.aes` 用于返回给前端加密数据时的加密密钥
 
-![](https://vkceyugu.cdn.bspapp.com/VKCEYUGU-cf0c5e69-620c-4f3c-84ab-f4619262939f/a4ca3d72-358e-4437-8766-d0b14e269697.png)
+![](https://cdn.fsq.pub/vkdoc/vk-client/a4ca3d72-358e-4437-8766-d0b14e269697.png)
 
 * 3、【新增】`vk.crypto.aes.encrypt` 用于加密数据
 * 4、【新增】`vk.crypto.aes.decrypt` 用于解密数据
@@ -667,7 +667,7 @@ console.log('sessionKey: ', sessionKey)
 ## 2.11.1（2022-08-22）
 * 1、【重要】前端 `微信登录` 、 `微信获取openid` 等接口不再返回 `sessionKey` 取而代之的是返回 `encryptedKey`（加密后的数据，云函数解密后可获得 `sessionKey`）
 * 2、【重要】新增配置 `vk.crypto.aes` 用于返回给前端加密数据时的加密密钥
-![](https://vkceyugu.cdn.bspapp.com/VKCEYUGU-cf0c5e69-620c-4f3c-84ab-f4619262939f/a4ca3d72-358e-4437-8766-d0b14e269697.png)
+![](https://cdn.fsq.pub/vkdoc/vk-client/a4ca3d72-358e-4437-8766-d0b14e269697.png)
 * 3、【新增】`vk.crypto.aes.encrypt` 用于加密数据
 * 4、【新增】`vk.crypto.aes.decrypt` 用于解密数据
 ```js
@@ -1496,7 +1496,7 @@ vk.callFunction({
 ### uniCloud 云函数路由研究群:22466457 如有问题或建议可以在群内讨论。
 ###  更新内容
 #### 1、【修复】常用的 vk.baseDao `javascript代码块提示`（有部分错误的问题：少,号的问题）（在编辑器输入dao.即可弹出代码提示）[点击查看详情](https://gitee.com/vk-uni/vk-uni-cloud-router/wikis/pages?sort_id=4019184&doc_id=975983)
-![](https://vkceyugu.cdn.bspapp.com/VKCEYUGU-cf0c5e69-620c-4f3c-84ab-f4619262939f/fe965ad9-e9ed-44fc-ad0b-5bc286988e09.png)
+![](https://cdn.fsq.pub/vkdoc/shared/fe965ad9-e9ed-44fc-ad0b-5bc286988e09.png)
 ##### 框架学习Q群：`22466457` 欢迎萌新和大佬来使用和共同改进框架
 
 ### 如果你觉得框架对你有用，可以在下方进行评论，也可以进行赞赏。
@@ -1505,7 +1505,7 @@ vk.callFunction({
 ### uniCloud 云函数路由研究群:22466457 如有问题或建议可以在群内讨论。
 ###  更新内容
 #### 1、【优化】新增常用的 vk.baseDao `javascript代码块提示` （在编辑器输入dao.即可弹出代码提示）[点击查看详情](https://gitee.com/vk-uni/vk-uni-cloud-router/wikis/pages?sort_id=4019184&doc_id=975983)
-![](https://vkceyugu.cdn.bspapp.com/VKCEYUGU-cf0c5e69-620c-4f3c-84ab-f4619262939f/fe965ad9-e9ed-44fc-ad0b-5bc286988e09.png)
+![](https://cdn.fsq.pub/vkdoc/shared/fe965ad9-e9ed-44fc-ad0b-5bc286988e09.png)
 #### 2、【优化】文档 [查看文档](https://gitee.com/vk-uni/vk-uni-cloud-router/wikis/pages?sort_id=2912167&doc_id=975983)
 ##### 框架学习Q群：`22466457` 欢迎萌新和大佬来使用和共同改进框架
 
